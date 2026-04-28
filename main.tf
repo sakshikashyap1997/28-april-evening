@@ -1,9 +1,9 @@
 resource "azurerm_resource_group" "rg" {
-  name = "rg777777"
+  name = "rg8888"
   location = "South India"
 }
 resource "azurerm_virtual_network" "vnet" {
-  name                = "my-vnet"
+  name                = "vnetwork"
   resource_group_name = azurerm_resource_group.rg.name
   location            = azurerm_resource_group.rg.location
   address_space       = ["10.0.0.0/16"]
